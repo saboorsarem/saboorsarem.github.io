@@ -4,11 +4,29 @@
 
 Persian, English and Russian speech-to-text for Windows. One floating orb, nothing else: tap it, speak, tap again — the text is already typed into whatever application you were writing in.
 
-## AVA v1.4.1.5 released
+## Download AVA v1.4.1.5
 
-- **Installer** — <a href="https://github.com/saboorsarem/saboorsarem.github.io/releases/latest/download/AVA-Setup.exe" target="_blank" rel="noopener noreferrer">`AVA-Setup.exe`</a> (Windows 10 / 11 x64)
-- **Size** — ~350 MB
-- **Release notes** — <a href="https://github.com/saboorsarem/saboorsarem.github.io/releases/latest" target="_blank" rel="noopener noreferrer">latest release</a>
+<div class="download-panel">
+  <div class="download-primary-row">
+    <a class="download-primary" data-download="primary" href="https://saboorsarem.github.io/downloads/AVA-1.4.1.5-win-x64.msi" target="_blank" rel="noopener noreferrer">Download AVA</a>
+    <span class="download-meta" data-download-meta>Detecting your system…</span>
+  </div>
+  <div class="download-variants">
+    <a class="download-variant" data-download="windows" href="https://saboorsarem.github.io/downloads/AVA-1.4.1.5-win-x64.msi" target="_blank" rel="noopener noreferrer">
+      <strong>Windows 10 / 11</strong>
+      <span>x64 · MSI installer</span>
+    </a>
+    <a class="download-variant" data-download="mac-arm64" href="https://github.com/saboorsarem/AVA/releases/download/v1.4.1.5/AVA-macos-arm64.pkg" target="_blank" rel="noopener noreferrer">
+      <strong>macOS · Apple Silicon</strong>
+      <span>AVA-macos-arm64 · PKG installer</span>
+    </a>
+    <a class="download-variant" data-download="mac-x64" href="https://github.com/saboorsarem/AVA/releases/download/v1.4.1.5/AVA-macos-x64.pkg" target="_blank" rel="noopener noreferrer">
+      <strong>macOS · Intel</strong>
+      <span>AVA-macos-x64 · PKG installer</span>
+    </a>
+  </div>
+  <p class="download-note">The main button selects the installer for this computer. macOS 11+ and Python 3 are required. ZIP archives are available only on <a data-download="github" href="https://github.com/saboorsarem/AVA/releases/tag/v1.4.1.5" target="_blank" rel="noopener noreferrer">GitHub Releases</a>.</p>
+</div>
 
 *Single-line top navigation bar with icons, Dynamic Island status capsule, 4-button AI Toolbar, faster streaming dictation without text deletion/repeats, and fixed wake-word & instant voice command execution.*
 

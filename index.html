@@ -123,34 +123,34 @@
   .platforms a { text-decoration: none; }
   .platforms a:hover .name, .platforms a:hover .state { color: var(--neon); }
 
-  .mac-store { max-width: 520px; margin: 20px 0; background: #fff; color: #111827;
-               border-radius: 18px; padding: 18px; box-shadow: 0 14px 40px rgba(0, 0, 0, .38);
-               font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  .mac-store { max-width: 520px; margin: 20px 0; background: rgba(5, 7, 10, .55); color: var(--fg);
+               border: 1px solid var(--neon); border-radius: 14px; padding: 18px;
+               font-family: var(--mono); }
   .mac-store-head { display: flex; align-items: center; gap: 12px; }
-  .mac-store-icon { width: 48px; height: 48px; border-radius: 13px; background: #1f2937; color: #fff;
+  .mac-store-icon { width: 48px; height: 48px; border-radius: 13px; background: var(--neon); color: #05070a;
                     display: grid; place-items: center; font-size: .9rem; font-weight: 800; letter-spacing: .04em; }
-  .mac-store-title { font-size: 1.05rem; font-weight: 700; }
-  .mac-store-sub { font-size: .82rem; color: #6b7280; }
-  .mac-store-toggle, .mac-store-all { width: 100%; border: 0; border-radius: 10px; padding: 12px;
+  .mac-store-title { font-size: 1.05rem; font-weight: 700; color: var(--neon); }
+  .mac-store-sub { font-size: .82rem; color: var(--muted); }
+  .mac-store-toggle, .mac-store-all { width: 100%; border: 1px solid var(--neon); border-radius: 10px; padding: 12px;
                                       font: inherit; font-weight: 700; cursor: pointer; text-align: center; }
-  .mac-store-toggle { margin-top: 14px; background: #0066ff; color: #fff; }
-  .mac-store-toggle:hover { background: #0057d9; }
-  .mac-store-panel { margin-top: 14px; border: 1px solid #dbeafe; border-radius: 12px;
-                     background: #f8fbff; padding: 12px; }
+  .mac-store-toggle { margin-top: 14px; background: transparent; color: var(--neon); }
+  .mac-store-toggle:hover, .mac-store-toggle:focus-visible { background: var(--neon); color: #05070a; outline: none; }
+  .mac-store-panel { margin-top: 14px; border: 1px solid var(--neon); border-radius: 12px;
+                     background: rgba(0, 255, 156, .05); padding: 12px; }
   .mac-store-panel[hidden] { display: none; }
-  .mac-store-kicker { font-size: .7rem; letter-spacing: .08em; color: #2563eb; font-weight: 800; margin-bottom: 8px; }
+  .mac-store-kicker { font-size: .7rem; letter-spacing: .08em; color: var(--neon); font-weight: 800; margin-bottom: 8px; }
   .mac-store-row { display: flex; align-items: center; gap: 10px; padding: 10px; border-radius: 8px;
-                   text-decoration: none; color: #111827; }
-  .mac-store-row + .mac-store-row { border-top: 1px solid #e5e7eb; }
-  .mac-store-row:hover { background: #eef4ff; }
-  .mac-store-dot { width: 26px; height: 26px; border-radius: 7px; background: #dbeafe; color: #2563eb;
+                   text-decoration: none; color: var(--fg); }
+  .mac-store-row + .mac-store-row { border-top: 1px solid var(--line); }
+  .mac-store-row:hover { background: rgba(0, 255, 156, .08); }
+  .mac-store-dot { width: 26px; height: 26px; border-radius: 7px; background: rgba(0, 255, 156, .12); color: var(--neon);
                    display: grid; place-items: center; font-size: .7rem; font-weight: 800; flex: 0 0 auto; }
   .mac-store-copy { display: flex; flex-direction: column; }
   .mac-store-label { font-size: .86rem; font-weight: 700; }
-  .mac-store-file { font-size: .76rem; color: #6b7280; }
-  .mac-store-size { margin-left: auto; font-size: .76rem; color: #6b7280; }
-  .mac-store-all { display: block; margin-top: 12px; background: #16a34a; color: #fff; text-decoration: none; }
-  .mac-store-all:hover { background: #15803d; }
+  .mac-store-file { font-size: .76rem; color: var(--muted); }
+  .mac-store-size { margin-left: auto; font-size: .76rem; color: var(--muted); }
+  .mac-store-all { display: block; margin-top: 12px; background: var(--neon); color: #05070a; text-decoration: none; }
+  .mac-store-all:hover { background: #00cc7a; }
 
   .ver { font-family: var(--mono); font-size: .72rem; letter-spacing: .1em; color: var(--neon);
          border: 1px solid var(--line); padding: 2px 8px; }

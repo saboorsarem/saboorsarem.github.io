@@ -17,10 +17,6 @@
       "sha256": "935b7b8f29521e6905644cd1b93e47e8783eecb37a6f8b49ee6bd5526c948cb9"
     }
   },
-  "zip_archives": {
-    "note": "macOS ZIP archives are published only on GitHub Releases, not on this website.",
-    "arm64": "https://github.com/saboorsarem/AVA/releases/download/v1.4.1.5/AVA-macos-arm64.zip",
-    "x64": "https://github.com/saboorsarem/AVA/releases/download/v1.4.1.5/AVA-macos-x64.zip"
-  },
+  "zip_archives": "macOS ZIP archives are published only on GitHub Releases, not on this website.",
   "github": "https://github.com/saboorsarem/AVA/releases/tag/v1.4.1.5"
 }

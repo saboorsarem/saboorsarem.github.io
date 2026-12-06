@@ -2,7 +2,7 @@
 
 <video src="/AVA-intro.mp4" controls playsinline preload="metadata"></video>
 
-Persian, English and Russian speech-to-text for Windows. One floating orb, nothing else: tap it, speak, tap again — the text is already typed into whatever application you were writing in.
+Persian, English and Russian speech-to-text for Windows and macOS. One floating orb, nothing else: tap it, speak, tap again — the text is already typed into whatever application you were writing in.
 
 ## Download AVA v1.4.1.5
 

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saboor Sarem</title>
+  <meta name="description" content="Software engineer. Native Windows apps in C# / .NET, Python tools for local LLMs, and AVA — offline speech-to-text in Persian, English and Russian." />
+  <meta property="og:title" content="Saboor Sarem" />
+  <meta property="og:description" content="Native Windows apps, Python tools for local LLMs, and AVA — offline speech-to-text." />
+  <meta property="og:image" content="https://saboorsarem.github.io/avatar.png" />
+  <link rel="icon" type="image/png" href="/logo.png" />
+  <link rel="apple-touch-icon" href="/avatar.png" />
+  <link rel="stylesheet" href="/_assets/styles.css" />
+</head>
+<body>
+  <header class="terminal-header"></header>
+  <nav class="nav">
+    <a class="nav-button" href="/">saboorsarem.github.io</a>
+    <a class="nav-button" href="/ava">ava</a>
+    <a class="nav-button" href="/projects">projects</a>
+  </nav>
+  <main class="content" id="content">
+{{content}}
+  </main>
+  <footer>
+    <p>
+      🗿 Markdown-driven · in the spirit of
+      <a href="https://github.com/pi0/pipress" target="_blank" rel="noopener noreferrer">[pipress]</a>
+      · <a id="md-source" href="/index.md" target="_blank" rel="noopener noreferrer">[markdown]</a>
+    </p>
+  </footer>
+  <script type="module">
+    import { init, mdToHtml } from "https://cdn.jsdelivr.net/npm/md4w/+esm";
+    await init();
+
+    const contentEl = document.getElementById("content");
+    const mdLink = document.getElementById("md-source");
+
+    function pageSrc() {
+      let p = decodeURIComponent(location.pathname).replace(/^\/+|\/+$/g, "");
+      if (!p) return "index.md";
+      if (p.endsWith(".md")) return p;
+      if (p.endsWith(".html")) return p.slice(0, -5) + ".md";
+      return p + ".md";
+    }
+
+    async function render() {
+      const src = pageSrc();
+      try {
+        const res = await fetch(src, { cache: "no-store" });
+        if (!res.ok) throw new Error(res.status);
+        const md = await res.text();
+        contentEl.innerHTML = mdToHtml(md);
+        const h1 = contentEl.querySelector("h1");
+        document.title = (h1 ? h1.textContent : "Saboor Sarem") + " ∷ Saboor Sarem";
+      } catch (e) {
+        contentEl.innerHTML =
+          "<h1>404</h1>\n<p>No markdown page at <code>/" +
+          src.replace(/</g, "&lt;") +
+          '</code>. <a href="/">Back home</a>.</p>';
+        document.title = "404 ∷ Saboor Sarem";
+      }
+      if (mdLink) mdLink.setAttribute("href", "/" + src);
+      const here = location.pathname.replace(/\/+$/, "") || "/";
+      document.querySelectorAll(".nav-button").forEach((a) => {
+        const target = (a.getAttribute("href") || "").replace(/\/+$/, "") || "/";
+        a.classList.toggle("active", target === here);
+      });
+      window.scrollTo(0, 0);
+    }
+
+    document.addEventListener("click", (e) => {
+      const a = e.target.closest("a");
+      if (!a || a.target === "_blank" || a.hasAttribute("download")) return;
+      const href = a.getAttribute("href") || "";
+      if (!href || href.startsWith("#") || href.startsWith("mailto:")) return;
+      if (a.host && a.host !== location.host) return;
+      if (/\.[a-z0-9]+$/i.test(href) && !/\.(md|html)$/i.test(href)) return;
+      e.preventDefault();
+      history.pushState({}, "", href);
+      render();
+    });
+
+    window.addEventListener("popstate", render);
+    render();
+  </script>
+</body>
+</html>

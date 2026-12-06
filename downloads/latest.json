@@ -1,0 +1,26 @@
+{
+  "version": "1.4.1.5",
+  "windows": {
+    "msi": "https://saboorsarem.github.io/downloads/AVA-1.4.1.5-win-x64.msi",
+    "size": 103441016,
+    "sha256": "29e07fe9f9b961f1c6f93086f49156601531cdca2c207132d8cf029564ea53a4"
+  },
+  "macos": {
+    "arm64": {
+      "pkg": "https://github.com/saboorsarem/AVA/releases/download/v1.4.1.5/AVA-macos-arm64.pkg",
+      "size": 43853703,
+      "sha256": "c45411bb1928397a6426222f120d4569320dc1d141a0b0d5d88a55f13de54380"
+    },
+    "x64": {
+      "pkg": "https://github.com/saboorsarem/AVA/releases/download/v1.4.1.5/AVA-macos-x64.pkg",
+      "size": 45495615,
+      "sha256": "935b7b8f29521e6905644cd1b93e47e8783eecb37a6f8b49ee6bd5526c948cb9"
+    }
+  },
+  "zip_archives": {
+    "note": "macOS ZIP archives are published only on GitHub Releases, not on this website.",
+    "arm64": "https://github.com/saboorsarem/AVA/releases/download/v1.4.1.5/AVA-macos-arm64.zip",
+    "x64": "https://github.com/saboorsarem/AVA/releases/download/v1.4.1.5/AVA-macos-x64.zip"
+  },
+  "github": "https://github.com/saboorsarem/AVA/releases/tag/v1.4.1.5"
+}

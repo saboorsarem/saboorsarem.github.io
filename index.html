@@ -125,24 +125,13 @@
   .platforms a { text-decoration: none; }
   .platforms a:hover .name, .platforms a:hover .state { color: var(--neon); }
 
-  .mac-store-panel { width: 100%; margin-top: 8px; border: 1px solid var(--neon); border-radius: 12px;
-                     background: rgba(0, 255, 156, .05); padding: 12px; }
+  .mac-store-panel { width: 100%; margin-top: 8px; border: 1px solid var(--neon); border-radius: 10px;
+                     background: rgba(0, 255, 156, .05); padding: 8px 10px;
+                     display: flex; align-items: center; gap: 10px; }
   .mac-store-panel[hidden] { display: none; }
-  .mac-store-kicker { font-size: .7rem; letter-spacing: .08em; color: var(--neon); font-weight: 800; margin-bottom: 8px; }
-  .mac-store-row { display: flex; align-items: center; gap: 10px; padding: 10px; border-radius: 8px;
-                   text-decoration: none; color: var(--fg); }
-  .mac-store-row + .mac-store-row { border-top: 1px solid var(--line); }
-  .mac-store-row:hover { background: rgba(0, 255, 156, .08); }
-  .mac-store-dot { width: 26px; height: 26px; border-radius: 7px; background: rgba(0, 255, 156, .12); color: var(--neon);
-                   display: grid; place-items: center; font-size: .7rem; font-weight: 800; flex: 0 0 auto; }
-  .mac-store-copy { display: flex; flex-direction: column; }
-  .mac-store-label { font-size: .86rem; font-weight: 700; }
-  .mac-store-file { font-size: .76rem; color: var(--muted); }
-  .mac-store-size { margin-left: auto; font-size: .76rem; color: var(--muted); }
-  .mac-store-all { display: block; width: 100%; margin-top: 12px; border: 1px solid var(--neon);
-                   border-radius: 10px; padding: 12px; background: var(--neon); color: #05070a;
-                   text-decoration: none; text-align: center; font-weight: 700; }
-  .mac-store-all:hover { background: #00cc7a; }
+  .mac-inline { font-family: var(--mono); font-size: .78rem; color: var(--neon); text-decoration: none; }
+  .mac-inline:hover { text-decoration: underline; }
+  .mac-inline-sep { color: var(--muted); font-size: .78rem; }
 
   .ver { font-family: var(--mono); font-size: .72rem; letter-spacing: .1em; color: var(--neon);
          border: 1px solid var(--line); padding: 2px 8px; }
@@ -266,24 +255,9 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
             <span class="name">macOS</span>
         <div class="mac-store-panel" id="mac-panel" hidden>
-          <div class="mac-store-kicker">BOTH BUILDS — ONE PANEL</div>
-          <a class="mac-store-row" id="mac-arm64" href="https://github.com/saboorsarem/AVA/releases/download/v1.4.1.5/AVA-macos-arm64.pkg" target="_blank" rel="noopener noreferrer">
-            <span class="mac-store-dot">A</span>
-            <span class="mac-store-copy">
-              <span class="mac-store-label">Apple Silicon · arm64</span>
-              <span class="mac-store-file">AVA-macos-arm64.pkg</span>
-            </span>
-            <span class="mac-store-size">43 MB</span>
-          </a>
-          <a class="mac-store-row" id="mac-x64" href="https://github.com/saboorsarem/AVA/releases/download/v1.4.1.5/AVA-macos-x64.pkg" target="_blank" rel="noopener noreferrer">
-            <span class="mac-store-dot">I</span>
-            <span class="mac-store-copy">
-              <span class="mac-store-label">Intel · x64</span>
-              <span class="mac-store-file">AVA-macos-x64.pkg</span>
-            </span>
-            <span class="mac-store-size">45 MB</span>
-          </a>
-          <a class="mac-store-all" href="https://github.com/saboorsarem/AVA/releases/tag/v1.4.1.5" target="_blank" rel="noopener noreferrer">Download Now</a>
+          <a class="mac-inline" id="mac-arm64" href="https://github.com/saboorsarem/AVA/releases/download/v1.4.1.5/AVA-macos-arm64.pkg" target="_blank" rel="noopener noreferrer">Apple Silicon</a>
+          <span class="mac-inline-sep">·</span>
+          <a class="mac-inline" id="mac-x64" href="https://github.com/saboorsarem/AVA/releases/download/v1.4.1.5/AVA-macos-x64.pkg" target="_blank" rel="noopener noreferrer">Intel</a>
         </div>
           </li>
         <li>

@@ -7,6 +7,5 @@
   "mac_x64": "https://github.com/saboorsarem/AVA/releases/download/v1.4.1.5/AVA-macos-x64.pkg",
   "github": "https://github.com/saboorsarem/AVA/releases/tag/v1.4.1.5",
   "linux": "https://github.com/saboorsarem/AVA/releases/download/v1.4.1.5/ava_1.4.1.5_amd64.deb",
-  "linux_size": 42757252,
-  "linux_install": "https://raw.githubusercontent.com/saboorsarem/AVA/main/scripts/install-linux.sh"
+  "linux_size": 42757252
 }

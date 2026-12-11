@@ -1,11 +1,11 @@
 {
-  "version": "1.4.1.6.7",
-  "msi": "https://saboorsarem.github.io/downloads/AVA-1.4.1.6.7-win-x64.msi",
-  "size": 104370828,
-  "sha256": "fc147183ebc41fb3a7ebe8cedf2904550f31df39b1b08abb777d431a55a7c4fe",
-  "mac_arm64": "https://github.com/saboorsarem/AVA/releases/download/v1.4.1.6.7/AVA-macos-arm64.pkg",
-  "mac_x64": "https://github.com/saboorsarem/AVA/releases/download/v1.4.1.6.7/AVA-macos-x64.pkg",
-  "github": "https://github.com/saboorsarem/AVA/releases/tag/v1.4.1.6.7",
-  "linux": "https://github.com/saboorsarem/AVA/releases/download/v1.4.1.6.7/ava_1.4.1.6.7_amd64.deb",
-  "linux_size": 42758612
+  "version": "1.4.1.7",
+  "msi": "https://saboorsarem.github.io/downloads/AVA-1.4.1.7-win-x64.msi",
+  "size": 104358540,
+  "sha256": "eaeda2fa6e62544b5463031800b198e06d8562a3bb66bdf5a9d7a7aa814d2f5a",
+  "mac_arm64": "https://github.com/saboorsarem/AVA/releases/download/v1.4.1.7/AVA-macos-arm64.pkg",
+  "mac_x64": "https://github.com/saboorsarem/AVA/releases/download/v1.4.1.7/AVA-macos-x64.pkg",
+  "github": "https://github.com/saboorsarem/AVA/releases/tag/v1.4.1.7",
+  "linux": "https://github.com/saboorsarem/AVA/releases/download/v1.4.1.7/ava_1.4.1.7_amd64.deb",
+  "linux_size": 42758542
 }

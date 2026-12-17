@@ -129,6 +129,15 @@
 
   .demo { display: block; width: 100%; height: auto; margin: 18px 0; border: 1px solid var(--line); background: #000; }
 
+  .demo-story { margin: 28px 0 24px; padding: 20px; border: 1px solid var(--line);
+                border-left: 2px solid var(--neon); background: rgba(0, 255, 156, .035); }
+  .demo-story .demo-kicker { font-family: var(--mono); font-size: .68rem; letter-spacing: .14em;
+                 text-transform: uppercase; color: var(--neon); margin: 0 0 7px; }
+  .demo-story h4 { font-family: var(--mono); font-size: clamp(1.05rem, 3vw, 1.32rem);
+                   line-height: 1.3; color: #fff; margin: 0 0 8px; }
+  .demo-story p:not(.demo-kicker) { margin: 0; max-width: 64ch; color: var(--muted); font-size: .91rem; }
+  .demo-story .demo { margin: 16px 0 0; }
+
   #stats { position: fixed; left: 14px; bottom: 14px; z-index: 10;
            max-width: min(480px, calc(100vw - 28px));
            font-family: var(--mono); font-size: .72rem; line-height: 1.7; color: var(--muted);
@@ -229,6 +238,15 @@
       <video class="demo" src="AVA-intro.mp4" width="1920" height="1080"
              autoplay muted loop playsinline controls
              aria-label="AVA intro video — one floating orb, speech typed straight into any app"></video>
+
+      <section class="demo-story" id="silent-speech-demo" aria-labelledby="silent-speech-heading">
+        <p class="demo-kicker">Silent speech · AVA v1.4.1.6</p>
+        <h4 id="silent-speech-heading">Whisper to your PC. No special hardware.</h4>
+        <p>AVA’s Silent Speech mode uses adaptive gain to pick up quiet speech through a standard laptop microphone. Instant, accurate transcription—processed locally on CPU, 100% offline.</p>
+        <video class="demo" src="AVA-quiet-speech.mp4" width="1280" height="720"
+               controls playsinline preload="metadata"
+               aria-label="AVA Silent Speech demo: quiet speech picked up by a standard laptop microphone and transcribed offline on CPU"></video>
+      </section>
 
       <ul class="chips">
         <li>100+ languages</li>
